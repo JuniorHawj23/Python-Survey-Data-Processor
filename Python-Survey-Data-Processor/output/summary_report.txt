@@ -1,0 +1,29 @@
+SURVEY DATA PROCESSING REPORT
+========================================
+Generated: 2026-12-05 18:11:39.575564
+
+Total responses: 12
+Duplicates removed: 1
+
+MISSING VALUES
+------------------------------
+respondent_id    0
+age              0
+department       0
+satisfaction     1
+recommend        0
+
+NUMERICAL STATISTICS
+------------------------------
+       respondent_id        age  satisfaction
+count      12.000000  12.000000          11.0
+mean      106.500000  32.500000           4.0
+std         3.605551   6.244998           1.0
+min       101.000000  25.000000           2.0
+25%       103.750000  27.750000           3.5
+50%       106.500000  31.500000           4.0
+75%       109.250000  35.750000           5.0
+max       112.000000  45.000000           5.0
+
+Average satisfaction: 4.00/5
+Recommendation percentage: 66.67%

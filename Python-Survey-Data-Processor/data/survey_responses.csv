@@ -1,0 +1,15 @@
+
+respondent_id,age,department,satisfaction,recommend
+101,25,IT,5,Yes
+102,32,HR,4,Yes
+103,28,Finance,3,No
+104,41,IT,5,Yes
+105,35,Marketing,4,Yes
+106,29,HR,2,No
+107,31,Finance,4,Yes
+108,26,Marketing,3,No
+109,45,IT,5,Yes
+110,38,HR,4,Yes
+110,38,HR,4,Yes
+111,27,Finance,,No
+112,33,Marketing,5,Yes
